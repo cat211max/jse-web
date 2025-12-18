@@ -26,6 +26,7 @@
     "@apollo/client": "3.0.0-beta.24",
     "@types/react": "^16.9.17",
     "apollo-link-context": "1.0.19",
+    "compo": "^0.3.0",
     "date-fns": "1.30.1",
     "graphql": "^14.5.8",
     "normalize.css": "8.0.1",
@@ -33,6 +34,8 @@
     "react-dom": "^16.12.0",
     "react-markdown": "4.2.2",
     "react-router-dom": "5.1.2",
+    "style": "^0.0.3",
+    "styled": "^1.0.0",
     "styled-components": "4.4.1"
   },
   "devDependencies": {
